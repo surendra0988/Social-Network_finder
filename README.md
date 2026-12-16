@@ -14,7 +14,7 @@ A simple C++ language project that uses **Graph Data Structures** to manage user
 
 ## Technologies Used
 
-- C Programming
+- C++ Programming
 - Graph
 - Adjacency List
 - Linked List

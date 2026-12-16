@@ -1,6 +1,6 @@
 # Social Network Connection Finder
 
-A simple C language project that uses **Graph Data Structures** to manage users and their friendships.
+A simple C++ language project that uses **Graph Data Structures** to manage users and their friendships.
 
 ## Features
 
